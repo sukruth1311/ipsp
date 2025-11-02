@@ -1,0 +1,37 @@
+{
+  "total_tests": 5,
+  "passed_tests": 5,
+  "success_rate": 100.0,
+  "test_results": [
+    {
+      "test": "API Root Endpoint",
+      "success": true,
+      "details": "Status: 200, Message: Intelligent Predictive Analytics System API",
+      "timestamp": "2025-11-02T15:20:17.745616"
+    },
+    {
+      "test": "CSV File Upload & Analysis",
+      "success": true,
+      "details": "Analysis ID: 433c0b79-ef9c-4deb-ab52-87f72245106f, Filename: test_sales.csv",
+      "timestamp": "2025-11-02T15:20:30.467574"
+    },
+    {
+      "test": "Get Analysis by ID",
+      "success": true,
+      "details": "All required fields present. Visualizations: 8",
+      "timestamp": "2025-11-02T15:20:30.587247"
+    },
+    {
+      "test": "Analysis Content Validation",
+      "success": true,
+      "details": "Stats: True, Viz: True (8), ML: True, Insights: True",
+      "timestamp": "2025-11-02T15:20:30.588590"
+    },
+    {
+      "test": "Get Analyses List",
+      "success": true,
+      "details": "Found 3 analyses",
+      "timestamp": "2025-11-02T15:20:30.633852"
+    }
+  ]
+}
